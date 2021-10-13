@@ -179,7 +179,7 @@ El esquemático del circuito se ve así:
 
 Una vez que se verificó que las frecuencias fueran las correctas para cada nota, el circuito se armó en físico, programando el PIC18F4550 con ayuda del Pickit 3 (o el programador universal que se encuentra en el laboratorio) y MPLAB X IPE.
 
-El funcionamiento del circuito se puede ver al dar clic [AQUÍ](****).
+El funcionamiento del circuito se puede ver al dar clic ******vídeo.
 
 
 # **Conclusiones**
