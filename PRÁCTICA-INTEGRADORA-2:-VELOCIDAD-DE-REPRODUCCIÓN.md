@@ -184,3 +184,8 @@ El funcionamiento del circuito se puede ver al dar clic [AQUÍ](https://youtu.be
 
 # **Conclusiones**
 
+La práctica integradora está sumamente basada en la práctica #4, por lo que la mayoría de las problemáticas fueron resueltas previamente. En esta ocasión creamos dos funciones con distintos valores en el periodo, pudiendo modificar la velocidad a la cual la canción se reproduce.
+
+Por otro lado, los únicos problemas físicos que tuvimos fueron debidos a una resistencia que no estaba funcionando correctamente, simplemente tuvimos que cambiarla.
+
+Consideramos que ambas prácticas anteriores fueron de gran ayuda para la realización de esta, no sólo por el código, sino por la experiencia en resolución de problemas con circuitos reales.
