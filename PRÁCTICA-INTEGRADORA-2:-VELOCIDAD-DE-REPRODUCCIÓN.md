@@ -1,4 +1,11 @@
 # **Resumen**
+En esta segunda práctica integradora continuamos con la línea de aprendizaje de prácticas anteriores, principalmente de la práctica 4 en la que implementamos un sistema que permitía reproducir diferentes melodías. En esta ocasión, partiendo del código de aquella práctica, se realizó un programa que reproducía una melodía a 3 distintas velocidades.
+
+Para la selección de la velocidad se utilizaron 3 _push buttons_, a los cuáles se les asignaría los únicos 3 pines de entrada. Al conectar el circuito, se reproduciría la melodía a una velocidad ‘normal’. Al presionar determinado _push button_ la velocidad cambiaría a la asignada a aquel botón. La melodía se reproduce por un medio, el cuál sería el _buzzer_, el único componente para el que se asignó un pin de salida.
+
+Fue utilizada la misma función para reproducir notas de acuerdo con el carácter correspondiente en el arreglo con la melodía. Por medio de interrupciones el programa identificaba qué pin se interrumpía, de esta forma al activarse cierto pin de entrada, se modificaba el valor de la variable de velocidad.
+
+Se utilizaron los softwares _MPLAB X IDE_ para programar el sistema escrito en C y _Proteus_ para simularlo. Finalmente se implementó de forma física y pudimos realizar ciertas mediciones con el osciloscopio
 
 
 # **Conceptos básicos**
